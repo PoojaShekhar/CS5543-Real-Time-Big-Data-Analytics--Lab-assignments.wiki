@@ -15,8 +15,14 @@
 
 ## **Screenshots** 
  
-Input file
-![Input File ](CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/Documentation/Lab1/Lab1.0.png)
+**## Input file**
+![Input file](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab1/Lab1.0.png)
+
+**## Code & Console Output**
+https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab1/Lab1.1.png
+
+**## Output File**
+https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab1/Lab1.2.png
 
 
    
