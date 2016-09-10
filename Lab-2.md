@@ -12,13 +12,16 @@ Input File
 
 Design & Implementation
 
+Screenshots
+
 References:
+
 http://xjlin0.github.io/tech/2015/08/30/suggesting-friends-by-mapreduce/
 https://github.com/xjlin0/cs246/tree/master/w2015/hw1
  
 
 
-Screenshots
+
 
 
 
