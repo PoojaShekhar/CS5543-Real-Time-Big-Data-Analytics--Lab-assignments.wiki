@@ -14,6 +14,9 @@
   Sequence of following actions were used : sortBy(_._1).coalesce(1).saveAsTextFile("output")
 
 ## **Screenshots** 
+ 
+Input file
+![Input File ](CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/Documentation/Lab1/Lab1.0.png)
 
 
    
