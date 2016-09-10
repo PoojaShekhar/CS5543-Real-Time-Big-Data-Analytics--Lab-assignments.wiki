@@ -1,5 +1,5 @@
 ## **Question**
-**Spark Programming**: `Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.`
+**Spark Programming**: Write a program (Java or Scala) using IntelliJ for _counting sentence_ and displaying it in a _sorted order_.
 
 ## **Configuration & Implementation**
 1. Spark was run in local mode on a quad core processor with 16 GB  of RAM with 2 local threads - "minimal parallelism".
