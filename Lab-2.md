@@ -11,6 +11,10 @@ Input File
 ![Input File](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab2/Input%20File.JPG)
 
 Design & Implementation
+
+References:
+http://xjlin0.github.io/tech/2015/08/30/suggesting-friends-by-mapreduce/
+https://github.com/xjlin0/cs246/tree/master/w2015/hw1
  
 
 
