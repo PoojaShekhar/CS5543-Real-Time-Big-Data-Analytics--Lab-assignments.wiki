@@ -8,8 +8,10 @@ Facebook keeps suggesting us mutual friends when we have common friends.I have t
 
 Input File
 
+![Input File](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab2/Input%20File.JPG)
 
-Design & Implementation 
+Design & Implementation
+ 
 
 
 Screenshots
