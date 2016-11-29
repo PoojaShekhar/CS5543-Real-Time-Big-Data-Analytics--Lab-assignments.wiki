@@ -13,4 +13,5 @@ At Kafka Producer metadata of the video was generated and posted to mlab.
 
 ![mlab](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab6/DataPostedToMLabByKafkaConsumer.png)
 
-![Metadat](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab6/metadata.txt)
+The original image had 346 frames and took 15171 milli seconds and our new video had 54 frames and took 525 milli seconds
+
