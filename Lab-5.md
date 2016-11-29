@@ -10,13 +10,13 @@ We provided car,home and person as a model.[https://github.com/PoojaShekhar/CS55
 ![Car-Object Detection](https://github.com/PoojaShekhar/CS5543-Real-Time-Big-Data-Analytics--Lab-assignments/blob/master/Documentation/Lab5/car.png)
 
 **Decision Tree**
-F-MEASURE: 0.5
-RECALL: 0.3333333333333333
-PRECISION: 1.0
-Accuracy : 0.333
+* F-MEASURE: 0.5
+* RECALL: 0.3333333333333333
+* PRECISION: 1.0
+* Accuracy : 0.333
 
 **Random Forest**
-F-MEASURE: 0.5
-RECALL: 0.3333333333333333
-PRECISION: 1.0
-Accuracy : 0.333
+* F-MEASURE: 0.5
+* RECALL: 0.3333333333333333
+* PRECISION: 1.0
+* Accuracy : 0.333
